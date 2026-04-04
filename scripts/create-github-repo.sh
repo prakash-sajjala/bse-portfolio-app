@@ -28,9 +28,7 @@ gh repo create "${REPO_NAME}" \
   --source=. \
   --public \
   --remote=origin \
+  --push \
   --description "BSE portfolio app (personal dev project)"
-
-echo "Pushing to origin..."
-git push -u origin HEAD
 
 echo "Done. Repo: $(gh repo view --json url -q .url 2>/dev/null || echo "https://github.com/<you>/${REPO_NAME}")"
