@@ -23,6 +23,9 @@ if git remote get-url origin >/dev/null 2>&1; then
   exit 1
 fi
 
+# Without this, `git push` during `gh repo create --push` often fails with exit 128 (auth).
+gh auth setup-git
+
 echo "Creating GitHub repo: ${REPO_NAME} (public) under your account..."
 gh repo create "${REPO_NAME}" \
   --source=. \
