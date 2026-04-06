@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0c0f14;
+  --foreground: #e8eaef;
+  --muted: #8b93a1;
+  --card: #141a22;
+  --accent: #3b82f6;
+  --positive: #22c55e;
+  --negative: #ef4444;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
